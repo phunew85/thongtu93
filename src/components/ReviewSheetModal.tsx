@@ -495,7 +495,7 @@ export const ReviewSheetModal: React.FC<ReviewSheetModalProps> = ({
                 </div>
                 <div>
                   <label className="block font-semibold text-[#52655F] mb-1">
-                    Số & Ngày QĐ bổ nhiệm Hạng II cũ
+                    Số & Ngày QĐ bổ nhiệm Hạng cũ
                   </label>
                   <input
                     type="text"
@@ -657,7 +657,7 @@ export const ReviewSheetModal: React.FC<ReviewSheetModalProps> = ({
                   </tr>
                   <tr>
                     <td colSpan={2} className="py-0.5">
-                      Quyết định bổ nhiệm Hạng II cũ:{' '}
+                      Quyết định bổ nhiệm Hạng cũ:{' '}
                       {appointmentDecisionInfo.trim() ||
                         '.......................................................................................................'}
                     </td>
