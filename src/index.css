@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Roboto", system-ui, -apple-system, sans-serif;
+  --font-sans: "Roboto", system-ui, -apple-system, sans-serif;
+  --font-mono: "Roboto", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: "Roboto", system-ui, -apple-system, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color: #17231F;
+    background-color: #F6F8F7;
+  }
+
+  h1, h2 {
+    text-wrap: balance;
+  }
+}
+
+.font-display {
+  font-family: "Roboto", system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-num {
+  font-family: "Roboto", system-ui, -apple-system, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Văn bản hành chính chuẩn Nghị định 30/2020/NĐ-CP */
+.nd30-paper {
+  width: 210mm;
+  min-height: 297mm;
+  padding: 20mm 15mm 20mm 30mm;
+  background: #ffffff;
+  color: #000000;
+  box-sizing: border-box;
+  line-height: 1.42;
+}
+
+.nd30-font-serif {
+  font-family: "Times New Roman", Times, Georgia, serif !important;
+}
+
+.nd30-font-serif * {
+  font-family: "Times New Roman", Times, Georgia, serif !important;
+}
+
+.nd30-font-roboto {
+  font-family: "Roboto", system-ui, -apple-system, sans-serif !important;
+}
+
+.nd30-font-roboto * {
+  font-family: "Roboto", system-ui, -apple-system, sans-serif !important;
+}
+
+.nd30-avoid-break {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 20mm 15mm 20mm 30mm;
+}
+
+@media print {
+  html,
+  body,
+  #root,
+  #root > div {
+    display: block !important;
+    width: 210mm !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .nd30-modal-shell {
+    position: static !important;
+    inset: auto !important;
+    background: transparent !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: block !important;
+    backdrop-filter: none !important;
+  }
+
+  .nd30-modal-card {
+    position: static !important;
+    max-width: none !important;
+    max-height: none !important;
+    width: 100% !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  .nd30-preview-scroll,
+  .nd30-scroll-x {
+    overflow: visible !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    display: block !important;
+  }
+
+  .nd30-paper {
+    width: 100% !important;
+    min-height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}

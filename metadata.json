@@ -1,0 +1,8 @@
+{
+  "name": "Trợ lý rà soát thông tư 93",
+  "description": "Ứng dụng tự kiểm tra diện xét lại hạng, điều kiện giữ Hạng II, tính chuyển xếp và bảo lưu lương, chuẩn bị hồ sơ minh chứng cho giáo viên Mầm non, Tiểu học và Trung học cơ sở theo Thông tư 93/2026/TT-BGDĐT và Công văn 8830.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
