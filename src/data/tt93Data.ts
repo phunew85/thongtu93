@@ -538,7 +538,7 @@ export function evaluateEligibility(input: DiagnosticInput): EvaluationResult {
           label: 'Chuẩn hóa mã số chức danh',
           passed: input.hasBachelorDegree,
           note: input.hasBachelorDegree
-            ? `Đã có bằng Đại học — liên hệ Phòng Nội vụ / BGH để chuyển xếp sang mã ${tIII.code}.`
+            ? `Đã có bằng Đại học — liên hệ Phòng Văn hóa - Xã hội phường Buôn Hồ / BGH để chuyển xếp sang mã ${tIII.code}.`
             : 'Tiếp tục hưởng lương hiện hành theo lộ trình nâng chuẩn đào tạo.',
         },
       ],
